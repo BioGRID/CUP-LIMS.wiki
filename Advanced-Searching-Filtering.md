@@ -1,12 +1,15 @@
 # Advanced Searching/Filtering
 When browsing many of the tables in ORCA, you are presented with the opportunity to filter/search the results presented using a global filter or using a more granulated advanced search. These can both be accessed as shown in the screenshot below.
 
-![Smart Search Filter Field](http://i.imgur.com/tYCiNuS.png)
+![Search Filter Fields](http://i.imgur.com/tYCiNuS.png)
 
-## Basic Search/Filtering Options
-If you type in a simple phrase into the global filter field, and click the **filter**, you will be performing a search across most of the columns displayed (some columns are skipped if searching is problematic). This is a very general search and should be used just for quick access to a subset of data that can be easily filtered for. For more complex filtering on individual columns, you will need to use the advanced search options.
+## Global Search/Filtering Options
+If you type in a simple phrase into the global filter field, and click the **filter** button, you will be performing a search across most of the columns displayed (some columns are skipped if searching is problematic). This is a very general search and should be used just for quick access to a subset of data that can be easily filtered for. For more complex filtering on individual columns, you will need to use the advanced search options.
 
 ## Advanced Search/Filtering Options
+Advanced searching allows you to more finely tune your query. Advanced searches allow for individual values applied to each column. Advanced searches also provide a wider variety of fields types to search on. In addition to text based fields, you can also search by numeric ranges and other non-text based data.
+
+![Advanced Searching](http://i.imgur.com/NINTq0x.png)
 
 When browsing curated data within the tables of the IMS, you can choose to filter the results in order to distil large datasets down to manageable sets. For example, when browsing a set of curated **Protein-Protein** interactions, you might want limit the data to only a single bait and single experimental system. This is accomplished via our smart search filter field shown below:
 
